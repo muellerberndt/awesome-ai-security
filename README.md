@@ -57,6 +57,7 @@ Understand prompt injection attacks that manipulate LLM behavior through crafted
 - [Sentinel Scan CLI](https://github.com/Ventrova/sentinel-scan-cli) - CLI and MCP server that scans MCP manifests for tool poisoning and rug-pulls, and runs a prompt injection and jailbreak suite against your own LLM endpoint.
 - [RansomLeak AI Security Training](https://ransomleak.com/catalogue/ai-security/) - Browser-based labs on prompt injection, jailbreaking and LLM attack scenarios, mapped to the OWASP Top 10 for LLM and agentic AI. Commercial training.
 - [Skill-audit](https://github.com/AgentPostmortem/Skill-audit) - Scanner for agent skills that flags prompt injection, dangerous shell use and secret access before installation. 31 rules, SARIF output, zero dependencies.
+- [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/) - Learning path for LLM and agent security, from prompt injection and jailbreaks to RAG, MCP and agent attacks.
 
 ### Adversarial Attacks
 Learn how adversarial examples fool neural networks and methods to defend against them.
