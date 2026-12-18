@@ -182,6 +182,8 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [PIC Standard](https://github.com/pic-standard/pic-standard) - Open protocol and verifier that require an AI agent to declare the intent, impact, provenance and evidence behind a high-impact tool call, and block the call before execution when that evidence does not verify. Python and TypeScript implementations are checked against shared conformance vectors.
 - [Decision Models as Guardrails](https://github.com/raxITlabs/decision-models-as-guardrails) - Open benchmark that runs 18 decision models and Amazon Bedrock Guardrails on the same 9,975 labelled guardrail checks, covering prompt attacks, content, denied topics, profanity, PII and grounding, and reports balanced accuracy and cost per 1,000 checks.
 
+- [AgentLeak](https://github.com/yagobski/agentleak) - Open-source benchmark for privacy leakage across seven internal channels in multi-agent LLM systems (1,000 scenarios, 4,979 traces); inter-agent leakage 68.8% vs 27.2% in final outputs. IEEE Access 2026, DOI 10.1109/ACCESS.2026.3704541.
+
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
 
