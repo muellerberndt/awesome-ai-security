@@ -123,6 +123,8 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [llm-redteam-banking-checklist](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist) - Go-live gate for LLM red teaming in banking that scores findings by harm category and severity, checks five go/no-go gates, and fails pytest or GitHub Actions when a gate is red.
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents such as Claude Code, Codex and Gemini CLI in a Linux micro-VM on a copy-on-write clone of the project, with outbound traffic limited to an allowlist proxy, then shows the diff so you apply files or hunks.
 
+- [Axivow](https://github.com/UzJu/Axivow) - Open-source self-hosted AIDR platform that secures AI coding agents with native runtime hooks, skill/MCP risk review, an optional LLM gateway, and audit.
+
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
 
