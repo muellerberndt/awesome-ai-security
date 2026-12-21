@@ -131,6 +131,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Recued](https://github.com/recued/recued) - Self-hosted gateway for access by AI agents to accounts such as mail, calendar and CRM, with configurable tool permissions, approval gates and audit records.
 - [ControlLoop](https://github.com/controlloop-security/controlloop) - Local static scanner and CI gate that builds a capability bill of materials from agent configuration and flags changes that expand agent authority.
 - [Agent Mandates](https://github.com/ajibadedapo/agent-mandates) - Draft framework and reference implementation for AI agent authority, revocation and audit, with action classes, maturity levels and a seven-check audit list.
+- [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Open-source local policy checks for covered AI coding-agent tool actions, with approval or blocking before execution.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
