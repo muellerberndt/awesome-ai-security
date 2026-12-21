@@ -143,6 +143,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [MAQPNA](https://maqpna.com) - Commercial closed-source self-hosted AI agent runtime with sandboxed sessions, gateway policy, DLP, human approval and audit logging.
 - [AsItIs](https://github.com/Katta041/asitis-agent-tools) - Read-only linter for CLAUDE.md, AGENTS.md, SKILL.md and Cursor rules that flags instructions hidden in HTML comments, invisible or bidi characters, and over-broad tool permissions in agent settings, with SARIF output for CI.
 - [Crumple](https://github.com/priberry-data/crumplelab) - AI coding-agent crash-test harness with simulated prompt-injection, tool-poisoning and supply-chain traps, run in Docker with synthetic canary credentials.
+- [AI Governance Templates](https://github.com/nosistech/governance-templates) - Open templates for AI tool inventories, vendor security questionnaires, acceptable-use policies and incident response playbooks, with OWASP LLM security notes.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
