@@ -139,6 +139,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Argus](https://github.com/gy15901580825/Argus) - Black-box red-team CLI for AI agents with probes for chat, browser, MCP and mock-payment workflows, framework mappings and SARIF output.
 - [ControlLayer](https://github.com/garroshub/ControlLayer) - Experimental execution-time authorization gate for AI agents that checks tool calls against identity, destination and source-content policy, with a paired AgentDojo evaluation.
 - [MCP security fixture](https://github.com/Excession-Labs/mcp-security-fixture) - An intentionally vulnerable local MCP server for testing MCP security tools; local use only.
+- [UltraProbe](https://github.com/ppcvote/ultraprobe) - Offline Node CLI that statically checks system prompts and agent tool descriptions for the presence of prompt-injection defenses, with OWASP mappings and SARIF output.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
