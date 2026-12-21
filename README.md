@@ -145,6 +145,8 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Crumple](https://github.com/priberry-data/crumplelab) - AI coding-agent crash-test harness with simulated prompt-injection, tool-poisoning and supply-chain traps, run in Docker with synthetic canary credentials.
 - [AI Governance Templates](https://github.com/nosistech/governance-templates) - Open templates for AI tool inventories, vendor security questionnaires, acceptable-use policies and incident response playbooks, with OWASP LLM security notes.
 - [vibeshield-mod](https://github.com/zColdWater/vibeshield-claude-mod) - Experimental Claude Code function hook that uses patterns to intercept selected client-bundle secret leaks and explicit .env staging commands.
+- [agent-bound](https://github.com/dortort/agent-bound) - Experimental access control framework for MCP servers with Android-style declarative permission manifests and runtime policy enforcement.
+- [ai-tool-guard](https://github.com/dortort/ai-tool-guard) - Policy enforcement middleware for Vercel AI SDK tool calls with guards, approvals, prompt-injection checks, output filtering, MCP drift detection and tracing.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
