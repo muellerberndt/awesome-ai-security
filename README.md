@@ -148,6 +148,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [agent-bound](https://github.com/dortort/agent-bound) - Experimental access control framework for MCP servers with Android-style declarative permission manifests and runtime policy enforcement.
 - [ai-tool-guard](https://github.com/dortort/ai-tool-guard) - Policy enforcement middleware for Vercel AI SDK tool calls with guards, approvals, prompt-injection checks, output filtering, MCP drift detection and tracing.
 - [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Scans the agent skills and MCP servers that AI agents load, in CI and before each commit.
+- [steerscan](https://github.com/trevor050/steerscan) - CPU-based pixel-statistics classifier for flagging potentially adversarially optimized steering images before they reach a vision-language model.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
