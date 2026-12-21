@@ -135,6 +135,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Open-source local policy checks for covered AI coding-agent tool actions, with approval or blocking before execution.
 - [WebMCP Explorer by Corsen AI](https://github.com/CorsenAI/webmcp-explorer) - Chrome extension for reviewing WebMCP tool descriptions and schemas for heuristic security indicators, with SARIF export and an optional approval-gated local MCP bridge.
 - [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - Local MIT teaching range for inspecting synthetic memory poisoning, provenance-aware recall and repair limits with a scripted agent.
+- [Standard Compute](https://standardcompute.com/security) - Commercial hosted LLM gateway with configurable provider, region and data-retention routing policies for prompts, retries and fallbacks.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
