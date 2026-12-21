@@ -152,6 +152,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [steerscan](https://github.com/trevor050/steerscan) - CPU-based pixel-statistics classifier for flagging potentially adversarially optimized steering images before they reach a vision-language model.
 - [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Open-source scanner for MCP servers that traces tool inputs to command, file and network sinks in source code and npm/PyPI packages, checks authentication on live servers, and reports what it could not check.
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - CLI and MCP server for AI-assisted development with local secret scanning, destructive-command checks and test gates, plus optional model-assisted analysis.
+- [Goalie](https://github.com/juw12/goalie) - Python scanner for agent skills, MCP configurations and tool lists with pattern-based checks for hidden instructions, risky settings and tool poisoning, plus an integrity lockfile and SARIF output.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
