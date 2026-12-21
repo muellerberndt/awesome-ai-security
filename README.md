@@ -147,6 +147,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [vibeshield-mod](https://github.com/zColdWater/vibeshield-claude-mod) - Experimental Claude Code function hook that uses patterns to intercept selected client-bundle secret leaks and explicit .env staging commands.
 - [agent-bound](https://github.com/dortort/agent-bound) - Experimental access control framework for MCP servers with Android-style declarative permission manifests and runtime policy enforcement.
 - [ai-tool-guard](https://github.com/dortort/ai-tool-guard) - Policy enforcement middleware for Vercel AI SDK tool calls with guards, approvals, prompt-injection checks, output filtering, MCP drift detection and tracing.
+- [Spellwarden](https://github.com/spellwarden-ai/spellwarden) - Scans the agent skills and MCP servers that AI agents load, in CI and before each commit.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
