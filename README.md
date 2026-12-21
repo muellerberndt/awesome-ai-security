@@ -126,6 +126,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Agent Security Harness](https://github.com/msaleme/red-team-blue-team-agent-fabric) - Adversarial test harness for MCP, A2A, agent payment protocols, human approval and skill supply-chain controls, with executable tests and explicit inconclusive verdicts.
 - [AI-FW](https://aifw.io) - Commercial self-hosted AI gateway with prompt-injection and jailbreak checks, PII masking, policy enforcement, model routing and audit logging.
 - [Speakeasy control plane](https://www.speakeasy.com/) - Commercial MCP gateway for agent tool access with identity-based permissions, action policies and audit logs.
+- [voltage-verify](https://github.com/VoltageGPU/voltage-verify) - Offline verifier for Intel TDX and NVIDIA GPU attestation bundles tied to a confidential workload manifest, including model and file digests and a challenge.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
