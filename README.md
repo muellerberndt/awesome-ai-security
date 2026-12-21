@@ -59,6 +59,7 @@ Understand prompt injection attacks that manipulate LLM behavior through crafted
 - [Skill-audit](https://github.com/AgentPostmortem/Skill-audit) - Scanner for agent skills that flags prompt injection, dangerous shell use and secret access before installation. 31 rules, SARIF output, zero dependencies.
 - [AI Chatbot Red-Team Starter](https://github.com/kaito3636/ai-chatbot-redteam-starter) - Canary-based red-team starter with 20 probes for prompt injection, system-prompt and secret leakage, with a Python CLI and promptfoo configuration.
 - [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/) - Learning path for LLM and agent security, from prompt injection and jailbreaks to RAG, MCP and agent attacks.
+- [aicordon](https://github.com/AICordon/aicordon) - Python library that detects indirect prompt injection in documents and tool outputs, locally without a GPU or through the Inola API.
 
 ### Adversarial Attacks
 Learn how adversarial examples fool neural networks and methods to defend against them.
