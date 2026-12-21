@@ -123,6 +123,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [llm-redteam-banking-checklist](https://github.com/ErcinDedeoglu/llm-redteam-banking-checklist) - Go-live gate for LLM red teaming in banking that scores findings by harm category and severity, checks five go/no-go gates, and fails pytest or GitHub Actions when a gate is red.
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents such as Claude Code, Codex and Gemini CLI in a Linux micro-VM on a copy-on-write clone of the project, with outbound traffic limited to an allowlist proxy, then shows the diff so you apply files or hunks.
 - [kosa8](https://kosa8.com) - Commercial sandbox that runs AI agents and their code in microVMs with their own kernel, locally or on kosa8 Cloud, with a host-enforced egress allowlist, API keys injected outside the VM, and checkpoint, rewind and fork of a running machine.
+- [Agent Security Harness](https://github.com/msaleme/red-team-blue-team-agent-fabric) - Adversarial test harness for MCP, A2A, agent payment protocols, human approval and skill supply-chain controls, with executable tests and explicit inconclusive verdicts.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
