@@ -125,6 +125,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [kosa8](https://kosa8.com) - Commercial sandbox that runs AI agents and their code in microVMs with their own kernel, locally or on kosa8 Cloud, with a host-enforced egress allowlist, API keys injected outside the VM, and checkpoint, rewind and fork of a running machine.
 - [Agent Security Harness](https://github.com/msaleme/red-team-blue-team-agent-fabric) - Adversarial test harness for MCP, A2A, agent payment protocols, human approval and skill supply-chain controls, with executable tests and explicit inconclusive verdicts.
 - [AI-FW](https://aifw.io) - Commercial self-hosted AI gateway with prompt-injection and jailbreak checks, PII masking, policy enforcement, model routing and audit logging.
+- [Speakeasy control plane](https://www.speakeasy.com/) - Commercial MCP gateway for agent tool access with identity-based permissions, action policies and audit logs.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
