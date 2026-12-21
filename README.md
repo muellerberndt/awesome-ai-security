@@ -137,6 +137,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Memory Poisoning Lab](https://github.com/RishabhPande/memory-poison-lab) - Local MIT teaching range for inspecting synthetic memory poisoning, provenance-aware recall and repair limits with a scripted agent.
 - [Standard Compute](https://standardcompute.com/security) - Commercial hosted LLM gateway with configurable provider, region and data-retention routing policies for prompts, retries and fallbacks.
 - [Argus](https://github.com/gy15901580825/Argus) - Black-box red-team CLI for AI agents with probes for chat, browser, MCP and mock-payment workflows, framework mappings and SARIF output.
+- [ControlLayer](https://github.com/garroshub/ControlLayer) - Experimental execution-time authorization gate for AI agents that checks tool calls against identity, destination and source-content policy, with a paired AgentDojo evaluation.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
