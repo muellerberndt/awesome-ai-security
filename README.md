@@ -128,6 +128,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Speakeasy control plane](https://www.speakeasy.com/) - Commercial MCP gateway for agent tool access with identity-based permissions, action policies and audit logs.
 - [voltage-verify](https://github.com/VoltageGPU/voltage-verify) - Offline verifier for Intel TDX and NVIDIA GPU attestation bundles tied to a confidential workload manifest, including model and file digests and a challenge.
 - [Scalekit](https://www.scalekit.com/) - Commercial authentication and authorization layer for AI agents with scoped OAuth credentials, virtual MCP servers and tool-call audit logs.
+- [Recued](https://github.com/recued/recued) - Self-hosted gateway for access by AI agents to accounts such as mail, calendar and CRM, with configurable tool permissions, approval gates and audit records.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
