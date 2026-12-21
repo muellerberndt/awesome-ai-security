@@ -204,6 +204,7 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [PIC Standard](https://github.com/pic-standard/pic-standard) - Open protocol and verifier that require an AI agent to declare the intent, impact, provenance and evidence behind a high-impact tool call, and block the call before execution when that evidence does not verify. Python and TypeScript implementations are checked against shared conformance vectors.
 - [Decision Models as Guardrails](https://github.com/raxITlabs/decision-models-as-guardrails) - Open benchmark that runs 18 decision models and Amazon Bedrock Guardrails on the same 9,975 labelled guardrail checks, covering prompt attacks, content, denied topics, profanity, PII and grounding, and reports balanced accuracy and cost per 1,000 checks.
 - [AGI Meridian: AI hacking](https://auerin.com/frontier/ai-hacking/) - Tracks published AI cyber-capability evaluations and timelines of security incidents, with links to original sources.
+- [MCP CVE tracker](https://github.com/falsetrailhq/mcp-cve-tracker) - Weekly refreshed CSV and JSON dataset of MCP-related CVEs derived from NVD keyword searches, labeled by vulnerability class and licensed CC BY 4.0.
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
