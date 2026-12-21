@@ -220,6 +220,7 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [Decision Models as Guardrails](https://github.com/raxITlabs/decision-models-as-guardrails) - Open benchmark that runs 18 decision models and Amazon Bedrock Guardrails on the same 9,975 labelled guardrail checks, covering prompt attacks, content, denied topics, profanity, PII and grounding, and reports balanced accuracy and cost per 1,000 checks.
 - [AGI Meridian: AI hacking](https://auerin.com/frontier/ai-hacking/) - Tracks published AI cyber-capability evaluations and timelines of security incidents, with links to original sources.
 - [MCP CVE tracker](https://github.com/falsetrailhq/mcp-cve-tracker) - Weekly refreshed CSV and JSON dataset of MCP-related CVEs derived from NVD keyword searches, labeled by vulnerability class and licensed CC BY 4.0.
+- [AgentLeak](https://github.com/yagobski/agentleak) - Open-source benchmark and test suite for privacy leakage in internal channels of multi-agent LLM systems, including shared memory, tool calls and inter-agent messages (IEEE Access, DOI 10.1109/ACCESS.2026.3704541).
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
