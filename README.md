@@ -158,6 +158,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe) - Runs agent tools in OpenShell or Docker sandboxes to observe their network destinations and draft least-privilege network policies, with static credential checks and optional signed evidence.
 - [Axivow](https://github.com/UzJu/Axivow) - Open-source self-hosted AI detection and response platform for coding agents, with runtime hooks, skill/MCP risk review, audit and an optional LLM gateway that reports evidence to its control plane.
 - [TxGuard](https://github.com/idioma/txguard) - Open-source transaction-risk analysis service for wallet-enabled AI agents, with unsigned EVM transaction simulation, token and typed-data checks, remote MCP integration and optional paid reports.
+- [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal) - Early-stage statically typed language and VM for AI agent workflows enforcing compile-time capability boundaries, budgets, sealed secret tracking, and append-only JSONL journaling. Source-available (BSL 1.1, converts to Apache 2.0 after 4 years).
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
