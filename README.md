@@ -129,6 +129,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [voltage-verify](https://github.com/VoltageGPU/voltage-verify) - Offline verifier for Intel TDX and NVIDIA GPU attestation bundles tied to a confidential workload manifest, including model and file digests and a challenge.
 - [Scalekit](https://www.scalekit.com/) - Commercial authentication and authorization layer for AI agents with scoped OAuth credentials, virtual MCP servers and tool-call audit logs.
 - [Recued](https://github.com/recued/recued) - Self-hosted gateway for access by AI agents to accounts such as mail, calendar and CRM, with configurable tool permissions, approval gates and audit records.
+- [ControlLoop](https://github.com/controlloop-security/controlloop) - Local static scanner and CI gate that builds a capability bill of materials from agent configuration and flags changes that expand agent authority.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
