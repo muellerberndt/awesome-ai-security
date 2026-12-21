@@ -140,6 +140,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [ControlLayer](https://github.com/garroshub/ControlLayer) - Experimental execution-time authorization gate for AI agents that checks tool calls against identity, destination and source-content policy, with a paired AgentDojo evaluation.
 - [MCP security fixture](https://github.com/Excession-Labs/mcp-security-fixture) - An intentionally vulnerable local MCP server for testing MCP security tools; local use only.
 - [UltraProbe](https://github.com/ppcvote/ultraprobe) - Offline Node CLI that statically checks system prompts and agent tool descriptions for the presence of prompt-injection defenses, with OWASP mappings and SARIF output.
+- [MAQPNA](https://maqpna.com) - Commercial closed-source self-hosted AI agent runtime with sandboxed sessions, gateway policy, DLP, human approval and audit logging.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
