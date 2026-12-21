@@ -156,6 +156,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Goalie](https://github.com/juw12/goalie) - Python scanner for agent skills, MCP configurations and tool lists with pattern-based checks for hidden instructions, risky settings and tool poisoning, plus an integrity lockfile and SARIF output.
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic local static analyzer for agent and MCP code that flags ambiguous tool descriptions, excessive grants, missing guardrails and reliability issues, with suggested fixes and SARIF output.
 - [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe) - Runs agent tools in OpenShell or Docker sandboxes to observe their network destinations and draft least-privilege network policies, with static credential checks and optional signed evidence.
+- [Axivow](https://github.com/UzJu/Axivow) - Open-source self-hosted AI detection and response platform for coding agents, with runtime hooks, skill/MCP risk review, audit and an optional LLM gateway that reports evidence to its control plane.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
