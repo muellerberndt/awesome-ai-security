@@ -103,7 +103,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Counterfit](https://github.com/Azure/counterfit) - Microsoft penetration testing tool for ML systems.
 - [Whistleblower](https://github.com/Repello-AI/whistleblower) - Repello AI's offensive tool for testing LLM applications against system prompt leakage attacks.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - NVIDIA programmable guardrails for LLM safety and security.
-- [Giskard](https://github.com/Giskard-AI/giskard) - Testing framework for AI models, scanning for vulnerabilities such as prompt injection, data leakage, and harmful outputs.
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) - Open-source testing framework for AI models and LLM agents, scanning for vulnerabilities such as prompt injection, jailbreaks and harmful outputs.
 - [SecML](https://secml.readthedocs.io/) - Secure and explainable ML library with attacks and defenses.
 - [Purple Llama (Meta)](https://github.com/meta-llama/PurpleLlama) - Open-source LLM safety tools including Llama Guard, Prompt Guard, Code Shield, and CyberSec Eval benchmarks.
 - [Agent-Wiz](https://github.com/Repello-AI/Agent-Wiz) - CLI that extracts agent workflows from LangChain, LangGraph, CrewAI and AutoGen and runs threat modeling over the resulting graphs.
