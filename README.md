@@ -226,6 +226,7 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [AGI Meridian: AI hacking](https://auerin.com/frontier/ai-hacking/) - Tracks published AI cyber-capability evaluations and timelines of security incidents, with links to original sources.
 - [MCP CVE tracker](https://github.com/falsetrailhq/mcp-cve-tracker) - Weekly refreshed CSV and JSON dataset of MCP-related CVEs derived from NVD keyword searches, labeled by vulnerability class and licensed CC BY 4.0.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Open-source benchmark and test suite for privacy leakage in internal channels of multi-agent LLM systems, including shared memory, tool calls and inter-agent messages (IEEE Access, DOI 10.1109/ACCESS.2026.3704541).
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Controlled honeypot evaluation of AI security agents across 180 trials, with aggregate contact, registration and audit counts and a separate authorized sandbox diagnostic replay; implementation and per-trial logs are not public.
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
