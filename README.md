@@ -109,6 +109,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [Agent-Wiz](https://github.com/Repello-AI/Agent-Wiz) - CLI that extracts agent workflows from LangChain, LangGraph, CrewAI and AutoGen and runs threat modeling over the resulting graphs.
 - [ai-evaluation](https://github.com/future-agi/ai-evaluation) - LLM evaluation framework with 50+ metrics, LLM-as-judge and guardrail scanners covering injection, PII and unsafe-output checks.
 - [SkilLock](https://github.com/skills-lock/skil-lock) - Behavior-pinning lockfile and capability-delta review for agent skills; blocks unapproved drift in shell, network and file access in CI with SARIF output.
+- [ORI Guardrail LoRA](https://github.com/chanathepb-netizen/ori-guardrail-lora) - Clean-room MIT QLoRA safety guardrail adapter (Qwen2.5-7B-Instruct, F1 0.9333, 0% over-refusal, 5.5x faster) and standalone deterministic RLVR verifier sandbox for MCP tool poisoning, Thai/ASEAN PDPA, and unsafe pre-sign checks.
 - [Nika](https://github.com/supernovae-st/nika) - Rust workflow engine for AI runs with hash-chained execution traces, default-deny allowlists for shell, network, file and tool access, and static secret-flow analysis.
 - [SourceryKit](https://github.com/ProvablyAI/sourcerykit) - Python SDK that checks an agent's tool calls and MCP handoffs against a trusted-endpoint allowlist and records the provenance of each answer.
 - [AI Security Registry](https://forefy.com/asr) - Registry of skills, goals and workflows for AI agents, with git-pinned versions reviewed before each update.
