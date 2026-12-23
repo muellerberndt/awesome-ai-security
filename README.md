@@ -199,6 +199,7 @@ AI-assisted exploit development and attack automation techniques.
 Tools that leverage AI for offensive security operations and analysis.
 
 - [Hound](https://github.com/scabench-org/hound) - AI auditor that builds adaptive knowledge graphs for deep code reasoning. Uses tiered AI approach for autonomous vulnerability discovery.
+- [Ultrafuzz](https://github.com/monad-developers/ultrafuzz) - Uses AI agents to audit smart contracts and test invariants with stateful fuzzing.
 - [HackGPT](https://github.com/NoDataFound/hackGPT) - LLM toolkit for offensive security.
 - [HackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT) - Autonomous red-teaming agent with benchmarks.
 - [GhidrAssist](https://github.com/jtang613/GhidrAssist) - LLM extension for Ghidra with ReAct agentic mode for autonomous reverse engineering investigation.
