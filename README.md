@@ -161,6 +161,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [TxGuard](https://github.com/idioma/txguard) - Open-source transaction-risk analysis service for wallet-enabled AI agents, with unsigned EVM transaction simulation, token and typed-data checks, remote MCP integration and optional paid reports.
 - [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal) - Early-stage statically typed language and VM for AI agent workflows enforcing compile-time capability boundaries, budgets, sealed secret tracking, and append-only JSONL journaling. Source-available (BSL 1.1, converts to Apache 2.0 after 4 years).
 - [RugSnare](https://github.com/Paraphern/rugsnare) - CLI and stdio/HTTP proxy that pins reviewed MCP tool definitions, detects contract changes in CI and quarantines changed tools pending review.
+- [AgentKeyRoute](https://agentkeyroute.com) - Commercial AI governance gateway with a free plan that checks model requests and MCP tool calls against policy, redacts secrets and personal data, holds risky tool calls for human approval, and writes every call to a tamper-evident audit log.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
