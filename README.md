@@ -167,6 +167,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [QWED](https://github.com/QWED-AI/qwed-verification) - Open-source Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers, and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used.
 - [Scanify AI Skill Scanner](https://scanify.to/markdown-checker) - Closed-source web checker that runs in the browser and flags prompt injection, hidden comments and invisible characters in SKILL.md, AGENTS.md and other Markdown files.
 - [AgentKeyRoute](https://agentkeyroute.com) - Commercial AI governance gateway with a free plan that checks model requests and MCP tool calls against policy, redacts secrets and personal data, holds risky tool calls for human approval, and writes every call to a tamper-evident audit log.
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Zero-dependency Python sandbox runtime for AI agents with spend limits, allowlists, and MCP containment.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
