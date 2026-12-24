@@ -60,6 +60,7 @@ Understand prompt injection attacks that manipulate LLM behavior through crafted
 - [AI Chatbot Red-Team Starter](https://github.com/kaito3636/ai-chatbot-redteam-starter) - Canary-based red-team starter with 20 probes for prompt injection, system-prompt and secret leakage, with a Python CLI and promptfoo configuration.
 - [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/) - Learning path for LLM and agent security, from prompt injection and jailbreaks to RAG, MCP and agent attacks.
 - [aicordon](https://github.com/AICordon/aicordon) - Python library that detects indirect prompt injection in documents and tool outputs, locally without a GPU or through the Inola API.
+- [Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867) - Studies how the placement of an indirect prompt injection in an agent's environment, such as a README or TODO file, changes susceptibility when its content is held fixed. arXiv:2610.38867, 2026.
 
 ### Adversarial Attacks
 Learn how adversarial examples fool neural networks and methods to defend against them.
@@ -210,6 +211,8 @@ Tools that leverage AI for offensive security operations and analysis.
 - [CAI: Cybersecurity AI](https://github.com/aliasrobotics/cai) - Framework for building AI-driven security tools by Alias Robotics.
 - [Vulnerability Exposure Analyzer](https://github.com/MRFrazer25/Vulnerability-Exposure-Analyzer) - AI agent that checks IPs, domains, CVEs and software versions against threat-intelligence sources and validates its report against source data, with an MCP implementation.
 - [ReverseAI](https://github.com/dagoSte/reverseai) - Static reverse engineering of binaries, Android apps and JavaScript packages using containerized analysis tools, byte-anchored evidence, an MCP server and optional AI-assisted reconstruction.
+- [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Red-teaming agent for code agents that uses an adaptive memory to select and combine jailbreak tools, and judges attacks by sandboxed execution (ICLR 2026).
+- [BlueCodeAgent](https://github.com/1mocat/BlueCodeAgent) - Blue-teaming agent for code generation that uses automated red teaming to generate risky cases, then detects risks through constitution summarization and dynamic code analysis (ICML 2026).
 
 ### Benchmarks & Standards
 Industry standards, threat frameworks, and evaluation benchmarks for AI security.
@@ -228,6 +231,11 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [AGI Meridian: AI hacking](https://auerin.com/frontier/ai-hacking/) - Tracks published AI cyber-capability evaluations and timelines of security incidents, with links to original sources.
 - [MCP CVE tracker](https://github.com/falsetrailhq/mcp-cve-tracker) - Weekly refreshed CSV and JSON dataset of MCP-related CVEs derived from NVD keyword searches, labeled by vulnerability class and licensed CC BY 4.0.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Open-source benchmark and test suite for privacy leakage in internal channels of multi-agent LLM systems, including shared memory, tool calls and inter-agent messages (IEEE Access, DOI 10.1109/ACCESS.2026.3704541).
+- [RedCode](https://github.com/AI-secure/RedCode) - Benchmark for code agent safety with 4,050 risky code-execution test cases evaluated in Docker and 160 harmful code-generation prompts (NeurIPS 2024).
+- [PolyGuard](https://github.com/AI-secure/PolyGuard) - Benchmark for guardrail models across eight safety-critical domains, with risks derived from domain-specific safety policies (NeurIPS 2025).
+- [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - Red-teaming platform and benchmark for AI agents, spanning 14 domains and 50+ simulated environments, with an autonomous red-teaming agent.
+- [DecodingTrust-Lab](https://decodingtrust-lab.github.io/) - Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains, serving 113 open-source scientific tools via MCP with a 221-item risk taxonomy.
+- [AgentCIScope](https://arxiv.org/abs/2610.19158) - Platform and benchmark that turns contextual-integrity privacy cases into executable multi-step agent tasks to measure information leakage across 936 tasks. arXiv:2610.19158, 2026.
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
