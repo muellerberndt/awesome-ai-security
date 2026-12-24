@@ -163,6 +163,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [ZAL (ZeroLog Agent Language)](https://github.com/ZerologCH/zal) - Early-stage statically typed language and VM for AI agent workflows enforcing compile-time capability boundaries, budgets, sealed secret tracking, and append-only JSONL journaling. Source-available (BSL 1.1, converts to Apache 2.0 after 4 years).
 - [RugSnare](https://github.com/Paraphern/rugsnare) - CLI and stdio/HTTP proxy that pins reviewed MCP tool definitions, detects contract changes in CI and quarantines changed tools pending review.
 - [mcp-guard-lite](https://github.com/kentsmallt/mcp-guard-lite) - Offline, zero-dependency Python checker for MCP client configs and tool manifests that flags hardcoded secrets, unpinned npx/uvx servers, over-privileged paths, cleartext HTTP endpoints, tool-poisoning directives and bidi/invisible characters.
+- [QWED](https://github.com/QWED-AI/qwed-verification) - Open-source Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers, and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
