@@ -241,6 +241,7 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [DecodingTrust-Agent Platform (DTap)](https://github.com/AI-secure/DecodingTrust-Agent-Platform) - Red-teaming platform and benchmark for AI agents, spanning 14 domains and 50+ simulated environments, with an autonomous red-teaming agent.
 - [DecodingTrust-Lab](https://decodingtrust-lab.github.io/) - Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains, serving 113 open-source scientific tools via MCP with a 221-item risk taxonomy.
 - [AgentCIScope](https://arxiv.org/abs/2610.19158) - Platform and benchmark that turns contextual-integrity privacy cases into executable multi-step agent tasks to measure information leakage across 936 tasks. arXiv:2610.19158, 2026.
+- [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Controlled honeypot evaluation of AI security agents across 180 trials, with aggregate contact, registration and audit counts and a separate authorized sandbox diagnostic replay; implementation and per-trial logs are not public.
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
