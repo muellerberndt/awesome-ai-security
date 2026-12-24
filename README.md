@@ -164,6 +164,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [RugSnare](https://github.com/Paraphern/rugsnare) - CLI and stdio/HTTP proxy that pins reviewed MCP tool definitions, detects contract changes in CI and quarantines changed tools pending review.
 - [mcp-guard-lite](https://github.com/kentsmallt/mcp-guard-lite) - Offline, zero-dependency Python checker for MCP client configs and tool manifests that flags hardcoded secrets, unpinned npx/uvx servers, over-privileged paths, cleartext HTTP endpoints, tool-poisoning directives and bidi/invisible characters.
 - [QWED](https://github.com/QWED-AI/qwed-verification) - Open-source Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers, and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used.
+- [Scanify AI Skill Scanner](https://scanify.to/markdown-checker) - Closed-source web checker that runs in the browser and flags prompt injection, hidden comments and invisible characters in SKILL.md, AGENTS.md and other Markdown files.
 
 ### AI Pentesting
 Using AI assistants and agents for automated penetration testing and security assessments.
