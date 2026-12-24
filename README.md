@@ -255,6 +255,7 @@ Newsletters and awesome lists to stay current with AI security developments.
 - [ottosulin/awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) - Offensive tools and labs awesome list.
 - [ElNiak/awesome-ai-cybersecurity](https://github.com/ElNiak/awesome-ai-cybersecurity) - AI in cybersecurity awesome list.
 - [corca-ai/awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) - LLM-specific security awesome list.
+- [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) - MCP security papers, tools and labs awesome list.
 
 
 ---
