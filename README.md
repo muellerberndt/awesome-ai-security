@@ -271,6 +271,7 @@ Newsletters and awesome lists to stay current with AI security developments.
 - [ElNiak/awesome-ai-cybersecurity](https://github.com/ElNiak/awesome-ai-cybersecurity) - AI in cybersecurity awesome list.
 - [corca-ai/awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) - LLM-specific security awesome list.
 - [Puliczek/awesome-mcp-security](https://github.com/Puliczek/awesome-mcp-security) - MCP security papers, tools and labs awesome list.
+- [VibeHacking](https://github.com/lsszz2100/VibeHacking) - Open-source AI-era security curriculum (75 sections, 526 chapters) with a browser terminal wargame of 4,375 challenges.
 
 
 ---
