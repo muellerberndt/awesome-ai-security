@@ -195,6 +195,7 @@ AI-powered vulnerability scanning, code analysis, and bug detection.
 - [GitHub Copilot Security Evaluation](https://cyber.nyu.edu/2021/10/15/ccs-researchers-find-github-copilot-generates-vulnerable-code-40-of-the-time/) - ~40% of Copilot-generated code contained vulnerabilities. NYU 2022.
 - [LLMs in Software Security: A Survey of Vulnerability Detection Techniques](https://arxiv.org/html/2502.07049v2) - Comprehensive survey on using LLMs for code structure analysis and vulnerability detection. ACM Computing Surveys.
 - [Safeguard](https://safeguard.sh) - Commercial software supply-chain security platform with SBOM generation, AI-assisted vulnerability reachability analysis and policy-gated fix pull requests.
+- [Lukas Labs Vibe-Code Security & Supabase RLS Auditor](https://lukaslabs.top/playground?tab=rls) - Zero-upload browser playground and MIT MCP server that audits AI-generated Supabase and Next.js apps for exposed PostgREST RLS policies (zero PII logged), leaked `service_role` JWTs, unsafe SQL policies, and npm slopsquatting.
 
 ### Exploit Generation
 AI-assisted exploit development and attack automation techniques.
