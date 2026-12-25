@@ -97,6 +97,7 @@ Model extraction, membership inference, and training data extraction attacks.
 - [TrustLLM Benchmark](https://trustllmbenchmark.github.io/TrustLLM-Website/) - Comprehensive trustworthiness benchmark spanning truthfulness, safety, fairness, robustness, privacy, and ethics.
 - [awesome-ml-privacy-attacks](https://github.com/stratosphereips/awesome-ml-privacy-attacks) - Curated list of 100+ papers on privacy attacks against machine learning.
 - [SecuredAI](https://securedai.com/) - Client-side prompt DLP for privacy: detects and masks PII and PHI before a prompt reaches the model, then restores the originals locally. Commercial.
+- [DataVeilAI](https://dataveilai.com/extension) - Browser extension and web scanner that checks AI prompts client-side for API keys, credentials, and personal data before they are sent to ChatGPT, Claude, or Gemini. Best-effort detection with published catch/miss test results. Commercial, free tier.
 
 ### Tools & Frameworks
 Security tools for testing and defending AI systems against adversarial attacks.
