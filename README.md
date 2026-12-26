@@ -99,6 +99,7 @@ Model extraction, membership inference, and training data extraction attacks.
 - [awesome-ml-privacy-attacks](https://github.com/stratosphereips/awesome-ml-privacy-attacks) - Curated list of 100+ papers on privacy attacks against machine learning.
 - [SecuredAI](https://securedai.com/) - Client-side prompt DLP for privacy: detects and masks PII and PHI before a prompt reaches the model, then restores the originals locally. Commercial.
 - [DataVeilAI](https://dataveilai.com/extension) - Browser extension and web scanner that checks AI prompts client-side for API keys, credentials, and personal data before they are sent to ChatGPT, Claude, or Gemini. Best-effort detection with published catch/miss test results. Commercial, free tier.
+- [RedactMint](https://redactmint.pages.dev/) - Client-side browser studio that redacts 15+ secret and PII patterns (with Luhn credit card and ISO-13616 Mod-97 IBAN verification) from AI prompts, logs, and CSVs into reversible indexed placeholders before pasting into LLMs, then restores originals locally. Commercial, free tier.
 
 ### Tools & Frameworks
 Security tools for testing and defending AI systems against adversarial attacks.
