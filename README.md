@@ -222,6 +222,7 @@ Tools that leverage AI for offensive security operations and analysis.
 - [ReverseAI](https://github.com/dagoSte/reverseai) - Static reverse engineering of binaries, Android apps and JavaScript packages using containerized analysis tools, byte-anchored evidence, an MCP server and optional AI-assisted reconstruction.
 - [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Red-teaming agent for code agents that uses an adaptive memory to select and combine jailbreak tools, and judges attacks by sandboxed execution (ICLR 2026).
 - [BlueCodeAgent](https://github.com/1mocat/BlueCodeAgent) - Blue-teaming agent for code generation that uses automated red teaming to generate risky cases, then detects risks through constitution summarization and dynamic code analysis (ICML 2026).
+- [Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder) - Free, no-login browser utility for designing and exporting deterministic Claude Code `.claude/settings.json` permission allow/deny rules and `PreToolUse` safety hooks to block unsafe shell commands or sensitive file access.
 
 ### Benchmarks & Standards
 Industry standards, threat frameworks, and evaluation benchmarks for AI security.
