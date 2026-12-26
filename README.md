@@ -62,6 +62,7 @@ Understand prompt injection attacks that manipulate LLM behavior through crafted
 - [aicordon](https://github.com/AICordon/aicordon) - Python library that detects indirect prompt injection in documents and tool outputs, locally without a GPU or through the Inola API.
 - [Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867) - Studies how the placement of an indirect prompt injection in an agent's environment, such as a README or TODO file, changes susceptibility when its content is held fixed. arXiv:2610.38867, 2026.
 - [RemMap Guard](https://github.com/remmapai/remmap-guard) - Local, zero-dependency prompt-injection and tool-output guardrail for AI agents, usable as a Python library, CLI or stdio MCP server.
+- [p07check](https://github.com/xuxu298/p07check) - Single-file Python CLI with no dependencies that runs 69 prompt-injection and secret-leak prompts against your own chatbot (OpenAI-compatible API or HTTP endpoint) and scores replies by canary and token string matching.
 
 ### Adversarial Attacks
 Learn how adversarial examples fool neural networks and methods to defend against them.
