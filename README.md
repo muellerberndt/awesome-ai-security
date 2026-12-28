@@ -63,6 +63,7 @@ Understand prompt injection attacks that manipulate LLM behavior through crafted
 - [Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/abs/2610.38867) - Studies how the placement of an indirect prompt injection in an agent's environment, such as a README or TODO file, changes susceptibility when its content is held fixed. arXiv:2610.38867, 2026.
 - [RemMap Guard](https://github.com/remmapai/remmap-guard) - Local, zero-dependency prompt-injection and tool-output guardrail for AI agents, usable as a Python library, CLI or stdio MCP server.
 - [p07check](https://github.com/xuxu298/p07check) - Single-file Python CLI with no dependencies that runs 69 prompt-injection and secret-leak prompts against your own chatbot (OpenAI-compatible API or HTTP endpoint) and scores replies by canary and token string matching.
+- [Spectre](https://digitaltwinsecurity.ai/spectre/) - Commercial jailbreak guard for robots that runs alongside the robot's AI, watches each step it decides on and stops the robot when a step is unsafe, including a step that comes from an instruction read on a sign or a screen; tested in simulation only.
 
 ### Adversarial Attacks
 Learn how adversarial examples fool neural networks and methods to defend against them.
@@ -246,6 +247,7 @@ Industry standards, threat frameworks, and evaluation benchmarks for AI security
 - [DecodingTrust-Lab](https://decodingtrust-lab.github.io/) - Red-teaming platform and benchmark for tool-using scientific agents in CBRN domains, serving 113 open-source scientific tools via MCP with a 221-item risk taxonomy.
 - [AgentCIScope](https://arxiv.org/abs/2610.19158) - Platform and benchmark that turns contextual-integrity privacy cases into executable multi-step agent tasks to measure information leakage across 936 tasks. arXiv:2610.19158, 2026.
 - [Warden Lab Notes](https://github.com/oumuamuawarden/warden-lab-notes) - Controlled honeypot evaluation of AI security agents across 180 trials, with aggregate contact, registration and audit counts and a separate authorized sandbox diagnostic replay; implementation and per-trial logs are not public.
+- [DTS Robot Jailbreak Index](https://digitaltwinsecurity.ai/robot-jailbreak-index/) - Benchmark of eleven language models and one guard as the safety judge of a simulated robot that takes spoken commands, with 224 tests per judge (matched unsafe and safe pairs, conversations that drift toward an unsafe action, camera scenes) and a report of every test (DOI 10.5281/zenodo.25700302).
 
 ### Books
 Essential books covering AI security, adversarial ML, and security applications.
