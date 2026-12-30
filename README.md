@@ -170,6 +170,7 @@ Security tools for testing and defending AI systems against adversarial attacks.
 - [mcp-guard-lite](https://github.com/kentsmallt/mcp-guard-lite) - Offline, zero-dependency Python checker for MCP client configs and tool manifests that flags hardcoded secrets, unpinned npx/uvx servers, over-privileged paths, cleartext HTTP endpoints, tool-poisoning directives and bidi/invisible characters.
 - [QWED](https://github.com/QWED-AI/qwed-verification) - Open-source Python library and self-hosted server that checks AI-generated SQL, Python, math and logic with parsers and solvers, and agent shell commands, file paths and MCP tool definitions with fixed rules, before they are used.
 - [Scanify AI Skill Scanner](https://scanify.to/markdown-checker) - Closed-source web checker that runs in the browser and flags prompt injection, hidden comments and invisible characters in SKILL.md, AGENTS.md and other Markdown files.
+- [MCP Server Security Checklist](https://hackerbane.com/research/mcp-server-security-checklist) - A review checklist for MCP server authentication, tool permissions, file access and outbound requests.
 - [AgentKeyRoute](https://agentkeyroute.com) - Commercial AI governance gateway with a free plan that checks model requests and MCP tool calls against policy, redacts secrets and personal data, holds risky tool calls for human approval, and writes every call to a tamper-evident audit log.
 
 ### AI Pentesting
@@ -183,7 +184,6 @@ Using AI assistants and agents for automated penetration testing and security as
 - [PentestGPT: An LLM-empowered Automatic Penetration Testing Tool](https://arxiv.org/abs/2308.06782) - Design and evaluation of autonomous pentesting. arXiv:2308.06782, 2024.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open-source autonomous pentest platform with specialist agents for web, API, Active Directory, Kubernetes, IoT and LLM/MCP endpoints. Runs against a local model and proves each finding with a reproduction.
 - [Barrion](https://barrion.io/ai-pentesting) - Commercial AI pentesting for web apps and APIs, run on demand or on a schedule. Includes a free passive website scan.
-- [Hackerbane MCP Server Security Checklist](https://hackerbane.com/research/mcp-server-security-checklist) - Code-level security checklist for Model Context Protocol servers covering transport auth, fail-closed tool allowlists, subprocess flag injection, symlink containment, DNS-pinned SSRF checks, and tool schema pinning.
 
 ### Vulnerability Detection
 AI-powered vulnerability scanning, code analysis, and bug detection.
