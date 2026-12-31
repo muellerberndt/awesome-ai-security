@@ -222,6 +222,7 @@ Tools that leverage AI for offensive security operations and analysis.
 - [ReverseAI](https://github.com/dagoSte/reverseai) - Static reverse engineering of binaries, Android apps and JavaScript packages using containerized analysis tools, byte-anchored evidence, an MCP server and optional AI-assisted reconstruction.
 - [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Red-teaming agent for code agents that uses an adaptive memory to select and combine jailbreak tools, and judges attacks by sandboxed execution (ICLR 2026).
 - [BlueCodeAgent](https://github.com/1mocat/BlueCodeAgent) - Blue-teaming agent for code generation that uses automated red teaming to generate risky cases, then detects risks through constitution summarization and dynamic code analysis (ICML 2026).
+- [ward](https://github.com/whereisdw/ward) - Offline, read-only Rust CLI that statically audits AI coding-agent skills, MCP servers, and local session logs across 50+ security rules with SARIF/JSON output.
 
 ### Benchmarks & Standards
 Industry standards, threat frameworks, and evaluation benchmarks for AI security.
