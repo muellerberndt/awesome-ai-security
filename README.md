@@ -222,6 +222,7 @@ Tools that leverage AI for offensive security operations and analysis.
 - [ReverseAI](https://github.com/dagoSte/reverseai) - Static reverse engineering of binaries, Android apps and JavaScript packages using containerized analysis tools, byte-anchored evidence, an MCP server and optional AI-assisted reconstruction.
 - [RedCodeAgent](https://github.com/1mocat/RedCodeAgent) - Red-teaming agent for code agents that uses an adaptive memory to select and combine jailbreak tools, and judges attacks by sandboxed execution (ICLR 2026).
 - [BlueCodeAgent](https://github.com/1mocat/BlueCodeAgent) - Blue-teaming agent for code generation that uses automated red teaming to generate risky cases, then detects risks through constitution summarization and dynamic code analysis (ICML 2026).
+- [ScopeGate](https://getscopegate.com) - Least-privilege GitHub App and SHA-bound CI proof action that blocks unapproved AI coding agent edits to sensitive paths, detects test tampering, and exports SOC 2 CC8.1 evidence without storing source code.
 
 ### Benchmarks & Standards
 Industry standards, threat frameworks, and evaluation benchmarks for AI security.
