@@ -104,6 +104,7 @@ Model extraction, membership inference, and training data extraction attacks.
 ### Tools & Frameworks
 Security tools for testing and defending AI systems against adversarial attacks.
 
+- [agent-config-guard](https://github.com/vovanmix-oss/agent-config-guard) - Static security scanner for AI coding agent and MCP configurations (`.mcp.json`, `.cursor/mcp.json`, `.codex/config.toml`) detecting unpinned `npx`/`uvx` commands, hardcoded secrets, and unsafe permissions with SARIF output.
 - [APort](https://aport.io) - AI agent identity verification and policy enforcement for autonomous systems.
 - [Counterfit](https://github.com/Azure/counterfit) - Microsoft penetration testing tool for ML systems.
 - [Whistleblower](https://github.com/Repello-AI/whistleblower) - Repello AI's offensive tool for testing LLM applications against system prompt leakage attacks.
